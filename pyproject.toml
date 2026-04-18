@@ -1,0 +1,83 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ctf-toolkit"
+version = "1.0.0"
+description = "A comprehensive terminal-based toolkit for Capture The Flag (CTF) competitions"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "TheRealFredP3D", email = "noreply@github.com"}
+]
+keywords = [
+    "ctf",
+    "capture-the-flag",
+    "security",
+    "terminal",
+    "textual",
+    "cli",
+    "hacking",
+    "cybersecurity"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: System :: Shells",
+    "Topic :: Utilities",
+]
+
+dependencies = [
+    "textual>=0.40.0",
+    "python-dotenv>=1.0.0",
+    "litellm>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-asyncio>=0.21.0",
+    "black>=23.0.0",
+    "ruff>=0.1.0",
+]
+
+[project.scripts]
+ctf-toolkit = "ctf_toolkit:main"
+
+[project.urls]
+Homepage = "https://github.com/TheRealFredP3D/CTF-Toolkit"
+Repository = "https://github.com/TheRealFredP3D/CTF-Toolkit"
+Issues = "https://github.com/TheRealFredP3D/CTF-Toolkit/issues"
+Changelog = "https://github.com/TheRealFredP3D/CTF-Toolkit/blob/main/CHANGELOG.md"
+
+[tool.setuptools]
+packages = ["ctf_toolkit"]
+
+[tool.setuptools.package-data]
+ctf_toolkit = ["*.py"]
+
+[tool.black]
+line-length = 100
+target-version = ['py38', 'py39', 'py310', 'py311', 'py312']
+
+[tool.ruff]
+line-length = 100
+target-version = "py38"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "UP"]
+ignore = ["E501"]
