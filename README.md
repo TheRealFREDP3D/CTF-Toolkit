@@ -2,6 +2,8 @@
 
 A comprehensive terminal-based toolkit for Capture The Flag (CTF) competitions, featuring an integrated terminal, markdown editor, AI assistant, and plugin management system.
 
+![Features](features.png)
+
 ## Features
 
 - **Terminal Interface**: Execute shell commands with command history and output display
